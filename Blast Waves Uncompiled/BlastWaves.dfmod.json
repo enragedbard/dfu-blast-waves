@@ -1,0 +1,16 @@
+{
+    "ModTitle": "BlastWaves",
+    "ModVersion": "0.1",
+    "ModAuthor": "Enragedbard",
+    "DFUnity_Version": "1.1.1",
+    "ModDescription": "AOE spell effects when casting Area spells, based on element / restoration.",
+    "GUID": "971ec3db-8222-46d4-9ade-4acf5bb10152",
+    "Files": [
+        "Assets/Game/Mods/BlastWaves/FireShockwave.prefab",
+        "Assets/Game/Mods/BlastWaves/ShockShockwave.prefab",
+        "Assets/Game/Mods/BlastWaves/FrostShockwave.prefab",
+        "Assets/Game/Mods/BlastWaves/RestorationShockwave.prefab",
+        "Assets/Game/Mods/BlastWaves/PoisonShockwave.prefab",
+        "Assets/Game/Mods/BlastWaves/MissileShockwaveVisual.cs"
+    ]
+}
